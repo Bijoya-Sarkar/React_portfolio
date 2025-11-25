@@ -2,25 +2,25 @@
   {
     "title": "Project A",
     "imageSrc": "projects/project.png",
-    "description": "This is a project made to learn the latest languages by building an app.",
-    "skills": ["React", "Express", "Node"],
-    "demo": "https://www.example.com",
-    "source": "https://www.github.com"
+    "description": "This is a project  that displays content based on different categories.",
+    "skills": ["React", "CSS", "HTML"],
+    "demo": "https://hot-train.surge.sh/",
+    "source": "https://github.com/Bijoya-Sarkar/Daily_news_portal"
   },
   {
-    "title": "Project B",
+    "title": "Auction Gallery",
     "imageSrc": "projects/project.png",
-    "description": "This is a project made to learn the latest languages by building an app.",
-    "skills": ["React", "Express", "Node", "Sass"],
-    "demo": "https://www.example.com",
-    "source": "https://www.github.com"
+    "description": "This project offers a clean, responsive interface with real-time bidding details and personalized favorite tracking.",
+    "skills": ["React", "CSS", "HTML"],
+    "demo": "http://discreet-talk.surge.sh/",
+    "source": "https://github.com/Bijoya-Sarkar/Auction-Gallery"
   },
   {
-    "title": "Project C",
+    "title": "Boi Pokaa ",
     "imageSrc": "projects/project.png",
-    "description": "This is a project made to learn the latest languages by building an app.",
-    "skills": ["React", "Express", "Node"],
-    "demo": "https://www.example.com",
-    "source": "https://www.github.com"
+    "description": "This is a modern and responsive online book shop built with React and Vite.",
+    "skills": ["React", "Vite", "CSS"],
+    "demo": "http://supreme-key.surge.sh/",
+    "source": "https://github.com/Bijoya-Sarkar/a-book-shop-React-app"
   }
 ]

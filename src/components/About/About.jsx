@@ -19,8 +19,7 @@ export const About = () => {
             <div className={styles.aboutItemText}>
               <h3>Frontend Developer</h3>
               <p>
-                I'm a frontend developer with experience in building responsive
-                and optimized sites
+                Frontend Developer specializing in React, crafting clean UI and smooth user experiences.
               </p>
             </div>
           </li>
@@ -37,10 +36,10 @@ export const About = () => {
           <li className={styles.aboutItem}>
             <img src={getImageUrl("about/cursorIcon.png")} alt="UI icon" />
             <div className={styles.aboutItemText}>
-              <h3>UI Designer</h3>
+              <h3>Project Mangement</h3>
               <p>
-                I have designed multiple landing pages and have created design
-                systems as well
+                As a Project Manager, I’ve helped make landing pages and design systems that are clear, consistent, 
+                and easy to use.
               </p>
             </div>
           </li>
